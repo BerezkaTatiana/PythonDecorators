@@ -67,4 +67,3 @@ def test_warning_if_slow_function_raises_exception(capsys):
     assert "0." in captured.out
 
 
-
