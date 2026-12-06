@@ -19,7 +19,8 @@ def slow_operation():
     time.sleep(0.2)
     return "Done"
 
-print(slow_operation())
+if __name__ == "__main__":
+    print(slow_operation())
 
 #Positive tests
 
