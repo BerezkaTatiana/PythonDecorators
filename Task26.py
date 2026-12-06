@@ -22,8 +22,8 @@ def get_data():
     print("Trying to connect")
     raise ConnectionError("Connection failed")
 
-
-get_data()
+if __name__ == "__main__":
+    get_data()
 
 def test_function_succeeds_on_first_attempt():
     calls = 0
