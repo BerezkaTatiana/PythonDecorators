@@ -16,7 +16,8 @@ def validate_result(predicate):
 def calculate():
     return 10
 
-print(calculate())
+if __name__ == "__main__":
+    print(calculate())
 
 def test_function_returns_correct_result():
     @validate_result(lambda x: x > 0)
