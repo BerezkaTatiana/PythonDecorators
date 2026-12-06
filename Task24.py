@@ -5,7 +5,7 @@ def measure_time(func):
         start = time.perf_counter()
 
         try:
-            result = func()
+            result = func(*args, **kwargs)
             return result
         finally:
             end = time.perf_counter()
