@@ -1,7 +1,7 @@
 import time, pytest
 
 def measure_time(func):
-    def wrapper():
+    def wrapper(*args, **kwargs):
         start = time.perf_counter()
 
         try:
