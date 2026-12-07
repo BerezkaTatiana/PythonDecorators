@@ -2,7 +2,7 @@ import time, asyncio, pytest
 from functools import wraps
 
 def async_measure_time(func):
-    @wraps(func)
+
     async def wrapper(*args, **kwargs):
         start = time.perf_counter()
 
